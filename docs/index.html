@@ -905,7 +905,9 @@
 
   function fmt(v, decimals = 2) {
     if (v == null) return '<span class="na">-</span>';
-    return sym() + (Number(v) * rates[currency]).toFixed(decimals);
+    const price = Number(v) * rates[currency];
+    const formatted = price.toFixed(decimals);
+    return sym() + (currency === "USD" && Number(formatted) !== price ? String(price) : formatted);
   }
 
   function fmtCtx(k) {
@@ -1259,15 +1261,11 @@
       byProvider[m.provider].push(m);
     });
 
-    const r = rates[currency];
-    const s = sym();
-
     function fmtRange(arr) {
       if (!arr.length) return '<span class="na">-</span>';
-      const mn = Math.min(...arr) * r;
-      const mx = Math.max(...arr) * r;
-      if (mn === mx) return s + mn.toFixed(2);
-      return s + mn.toFixed(2) + " - " + s + mx.toFixed(2);
+      const mn = Math.min(...arr);
+      const mx = Math.max(...arr);
+      return mn === mx ? fmt(mn) : fmt(mn) + " - " + fmt(mx);
     }
 
     const rows = Object.keys(byProvider).sort().map(provider => {
