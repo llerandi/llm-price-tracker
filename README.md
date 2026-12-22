@@ -25,14 +25,15 @@ Prices in USD per 1 million tokens. Sorted by provider, then by input price.
 | Provider | Model | Input ($/1M) | Output ($/1M) | Context | Capabilities |
 |----------|-------|:------------:|:-------------:|:-------:|:------------:|
 | AI21 Labs | Jamba 1.7 Large | $2.00 | $8.00 | 256K | tools |
-| Amazon Bedrock | Nova Micro | $0.04 | $0.14 | 128K | tools |
+| Amazon Bedrock | Nova Micro | $0.035 | $0.14 | 128K | tools |
 | Anthropic | Claude Haiku 4.5 | $1.00 | $5.00 | 200K | vision, tools |
+| Anti-Refusal | DeepSeek V4.1 Flash 1214 Abliterated | $0.075 | $0.37 | 1M | tools, reasoning |
 | Azure OpenAI | GPT-5.4 Nano | $0.20 | $1.25 | 1M | vision, tools |
 | Cerebras | GPT-OSS 120B | $0.35 | $0.75 | 128K | tools |
-| Cohere | Command R7B | $0.04 | $0.15 | 128K | tools |
+| Cohere | Command R7B | $0.0375 | $0.15 | 128K | tools |
 | DeepSeek | DeepSeek V4 | $0.07 | $0.28 | 64K | tools |
 | Fireworks AI | DeepSeek V4 Flash | $0.14 | $0.28 | 128K | tools |
-| Google | Text Embedding 005 | $0.01 | N/A | 2K | - |
+| Google | Text Embedding 005 | $0.006 | N/A | 2K | - |
 | Groq | Llama 4 Scout | $0.05 | $0.08 | 128K | vision, tools |
 | Mistral | Devstral Small 2 | $0.10 | $0.30 | 128K | tools |
 | OpenAI | Text Embedding 3 Small | $0.02 | N/A | 8K | - |
@@ -41,7 +42,7 @@ Prices in USD per 1 million tokens. Sorted by provider, then by input price.
 | Together AI | Llama 4 Scout | $0.18 | $0.59 | 128K | vision, tools |
 | Voyage AI | Voyage 4 Lite | $0.02 | N/A | 32K | - |
 | xAI | Grok Build 0.1 | $1.00 | $2.00 | 256K | tools |
-_Showing the cheapest model per provider (17 providers shown, 64 models total). [**View all models with filters and comparison →**](https://llerandi.github.io/llm-price-tracker/)_
+_Showing the cheapest model per provider (18 providers shown, 66 models total). [**View all models with filters and comparison →**](https://llerandi.github.io/llm-price-tracker/)_
 <!-- PRICING_TABLE_END -->
 
 ---
