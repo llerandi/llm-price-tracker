@@ -160,7 +160,7 @@
       "model_id": "deepseek-v4.1-flash-uncensored",
       "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
       "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.37,
+      "output_per_1m_usd": 0.15,
       "context_window_k": 1049,
       "supports_vision": false,
       "supports_function_calling": true,
