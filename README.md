@@ -27,7 +27,7 @@ Prices in USD per 1 million tokens. Sorted by provider, then by input price.
 | AI21 Labs | Jamba 1.7 Large | $2.00 | $8.00 | 256K | tools |
 | Amazon Bedrock | Nova Micro | $0.035 | $0.14 | 128K | tools |
 | Anthropic | Claude Haiku 4.5 | $1.00 | $5.00 | 200K | vision, tools |
-| Anti-Refusal | DeepSeek V4.1 Flash 1214 Abliterated | $0.075 | $0.37 | 1M | tools, reasoning |
+| Anti-Refusal | DeepSeek V4.1 Flash 1214 Abliterated | $0.075 | $0.15 | 1M | tools, reasoning |
 | Azure OpenAI | GPT-5.4 Nano | $0.20 | $1.25 | 1M | vision, tools |
 | Cerebras | GPT-OSS 120B | $0.35 | $0.75 | 128K | tools |
 | Cohere | Command R7B | $0.0375 | $0.15 | 128K | tools |
