@@ -263,7 +263,7 @@
       "model_name": "Arka 1.3 Max",
       "input_per_1m_usd": 0.1,
       "output_per_1m_usd": 0.4,
-      "context_window_k": 262,
+      "context_window_k": 256,
       "supports_vision": true,
       "supports_function_calling": true,
       "is_reasoning": true,
