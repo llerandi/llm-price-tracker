@@ -30,6 +30,8 @@ SITE_URL = "https://llerandi.github.io/llm-price-tracker/"
 def fmt_price(value: float | None) -> str:
     if value is None:
         return "N/A"
+    if value != round(value, 2):
+        return f"${value}"
     return f"${value:.2f}"
 
 

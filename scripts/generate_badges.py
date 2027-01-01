@@ -35,6 +35,8 @@ def slug(model_id: str) -> str:
 def fmt_price(value: float | None) -> str:
     if value is None:
         return "N/A"
+    if value != round(value, 2):
+        return f"${value}/1M"
     return f"${value:.2f}/1M"
 
 
