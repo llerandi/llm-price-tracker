@@ -258,6 +258,23 @@
       "cache_write_per_1m_usd": null
     },
     {
+      "provider": "BuildItOmi",
+      "model_id": "arka-1.3-max",
+      "model_name": "Arka 1.3 Max",
+      "input_per_1m_usd": 0.1,
+      "output_per_1m_usd": 0.4,
+      "context_window_k": 256,
+      "supports_vision": true,
+      "supports_function_calling": true,
+      "is_reasoning": true,
+      "tier": "efficient",
+      "notes": "Also takes speech input.",
+      "batch_input_per_1m_usd": null,
+      "batch_output_per_1m_usd": null,
+      "cache_read_per_1m_usd": null,
+      "cache_write_per_1m_usd": null
+    },
+    {
       "provider": "Cerebras",
       "model_id": "cerebras-gpt-oss-120b",
       "model_name": "GPT-OSS 120B",
